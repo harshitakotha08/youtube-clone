@@ -1,0 +1,31 @@
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 55px;
+    bottom:0;
+    background-color: white;
+    width:70px;
+    z-index:2000;
+    padding-top: 5px;
+    cursor: pointer;
+
+}
+.sidebar-link{
+    height: 76px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.sidebar-link:hover{
+    background-color:gainsboro;
+
+}
+.sidebar-link img{
+    height:25px;
+    margin-bottom: 3px;
+    
+}
+.sidebar-link div{
+    font-size: 10px;
+}
